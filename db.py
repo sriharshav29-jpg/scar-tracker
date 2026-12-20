@@ -6,6 +6,18 @@ DB_PATH = "scar_tracker.db"
 
 STATUSES = ["Open", "Response received", "Under review", "Closed"]
 
+EDITABLE_FIELDS = {
+    "status",
+    "due_date",
+    "problem",
+    "containment",
+    "root_cause",
+    "corrective_action",
+    "verification",
+    "prevention",
+    "closure_notes",
+}
+
 
 @contextmanager
 def connect():
@@ -86,3 +98,20 @@ def get_scar(scar_id):
     with connect() as conn:
         row = conn.execute("SELECT * FROM scars WHERE id = ?", (scar_id,)).fetchone()
     return dict(row) if row else None
+
+
+def update_scar(scar_id, **fields):
+    """Update only the fields given, such as update_scar(1, status='Closed')."""
+    bad = set(fields) - EDITABLE_FIELDS
+    if bad:
+        raise ValueError(f"Cannot edit: {', '.join(sorted(bad))}")
+    if not fields:
+        return
+    if "status" in fields and fields["status"] not in STATUSES:
+        raise ValueError(f"Unknown status: {fields['status']}")
+    assignments = ", ".join(f"{name} = ?" for name in fields)
+    with connect() as conn:
+        conn.execute(
+            f"UPDATE scars SET {assignments} WHERE id = ?",
+            (*fields.values(), scar_id),
+        )
