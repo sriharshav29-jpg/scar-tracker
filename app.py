@@ -11,6 +11,12 @@ st.set_page_config(page_title="SCAR Tracker", layout="wide")
 st.title("SCAR / 8D Tracker")
 st.caption("Track supplier corrective action requests. Use fake data when testing.")
 
+
+def is_overdue(scar, today_str):
+    """A SCAR is overdue if its due date has passed and it is not closed."""
+    return bool(scar["due_date"]) and scar["due_date"] < today_str and scar["status"] != "Closed"
+
+
 tab_list, tab_new, tab_edit = st.tabs(["All SCARs", "New SCAR", "Open / Edit"])
 
 with tab_new:
@@ -42,13 +48,49 @@ with tab_new:
 
 with tab_list:
     scars = db.list_scars()
+    today = date.today().isoformat()
+    soon = (date.today() + timedelta(days=7)).isoformat()
+
     if not scars:
         st.info("No SCARs yet. Create one in the New SCAR tab.")
     else:
-        today = date.today().isoformat()
+        open_scars = [s for s in scars if s["status"] != "Closed"]
+        overdue_scars = [s for s in scars if is_overdue(s, today)]
+        due_soon = [s for s in open_scars if s["due_date"] and today <= s["due_date"] <= soon]
+
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Total SCARs", len(scars))
+        m2.metric("Not closed", len(open_scars))
+        m3.metric("Overdue", len(overdue_scars))
+        m4.metric("Due in 7 days", len(due_soon))
+
+        f1, f2, f3 = st.columns([2, 2, 1])
+        supplier_names = sorted({s["supplier"] for s in scars})
+        pick_suppliers = f1.multiselect("Supplier", supplier_names)
+        pick_status = f2.multiselect("Status", db.STATUSES)
+        only_overdue = f3.checkbox("Overdue only")
+        search = st.text_input("Search SCAR number, part number, or problem text")
+
+        shown = scars
+        if pick_suppliers:
+            shown = [s for s in shown if s["supplier"] in pick_suppliers]
+        if pick_status:
+            shown = [s for s in shown if s["status"] in pick_status]
+        if only_overdue:
+            shown = [s for s in shown if is_overdue(s, today)]
+        if search.strip():
+            q = search.strip().lower()
+            shown = [
+                s for s in shown
+                if q in s["scar_number"].lower()
+                or q in (s["part_number"] or "").lower()
+                or q in s["problem"].lower()
+            ]
+
+        st.caption(f"Showing {len(shown)} of {len(scars)} SCARs")
+
         rows = []
-        for s in scars:
-            overdue = bool(s["due_date"]) and s["due_date"] < today and s["status"] != "Closed"
+        for s in shown:
             rows.append(
                 {
                     "SCAR": s["scar_number"],
@@ -56,10 +98,23 @@ with tab_list:
                     "Part": s["part_number"],
                     "Status": s["status"],
                     "Due": s["due_date"],
-                    "Overdue": "YES" if overdue else "",
+                    "Overdue": "YES" if is_overdue(s, today) else "",
                 }
             )
-        st.dataframe(rows, use_container_width=True, hide_index=True)
+        if rows:
+            st.dataframe(rows, use_container_width=True, hide_index=True)
+        else:
+            st.warning("No SCARs match these filters.")
+
+        with st.expander("Not-closed SCARs by supplier"):
+            counts = {}
+            for s in open_scars:
+                counts[s["supplier"]] = counts.get(s["supplier"], 0) + 1
+            if counts:
+                summary = [{"Supplier": k, "Not closed": v} for k, v in sorted(counts.items(), key=lambda kv: -kv[1])]
+                st.dataframe(summary, use_container_width=True, hide_index=True)
+            else:
+                st.write("Every SCAR is closed.")
 
 with tab_edit:
     all_scars = db.list_scars()
