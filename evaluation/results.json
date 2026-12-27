@@ -1,0 +1,1576 @@
+{
+  "all_good": {
+    "expected_fail": [],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates noise after run-in on 6205 bearings, names lot L4411, about 2,000 pcs, and 3 returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in transit, and customer stock, using 100% NVH sort against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Greasing station filter bypassed after the 11/04 maintenance change, letting particles over 50 microns into grease, is a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station running without the filter, and the NVH limit is tightened and validated."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "Each of the three actions lists an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and filter interlock extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_problem_scope": {
+    "expected_fail": [
+      "problem_scope"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "The response never states the defect outright, but it implies it (NVH noise, debris in grease) and gives quantities: 1,200 pcs stock, 800 pcs WIP, 38 rejected."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "It covers supplier stock, WIP, in-transit parts and the customer's stock, and names the method as an NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Certified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "The root cause is a process/equipment condition: the greasing station filter was bypassed after the 11/04 maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "It cites teardown of 3 returned units showing debris, plus attached particle count data, photos and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "The final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "A fixed in-line filter with a flow interlock stops the station running without the filter, and the NVH limit is tightened and validated."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three actions list an owner (Maintenance, Quality, Production) and a due date (1/10, 1/05, 12/28)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "It tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "The PFMEA and control plan are updated, and the filter interlock is being added to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_containment": {
+    "expected_fail": [
+      "certified_material",
+      "containment"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names part 6205 bearings, lot L4411, 3 returns for noise after run-in, and about 2,000 pcs in the lot."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "States 'none was needed', so no locations or sort/inspection method are covered."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, label, or date code method for identifying certified-good material, and no ship start date."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Root cause is a process/equipment condition: greasing station filter bypassed after a maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station running without the filter, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "The three listed corrective actions have owners and dates, but the prevention action (extending the interlock to the other two stations) has no owner, and the PFMEA/control plan update has no owner or date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_certified_material": {
+    "expected_fail": [
+      "certified_material"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates noise after run-in on 6205 bearings, names lot L4411, 3 returns, and about 2,000 pcs in the lot."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit, and customer stock, sorted with NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, label, or date code method for identifying certified-good material and no ship start date is described."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Root cause is a process/equipment condition: greasing station filter bypassed after the 11/04 maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Installs a fixed in-line filter with a flow interlock so the station cannot run without it, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three corrective actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_root_cause_is_cause": {
+    "expected_fail": [
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names part 6205 bearings, lot L4411, about 2,000 pcs, and the defect of noise after run-in with 3 customer returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts, and customer stock sorting, using NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "Root cause is stated only as 'operator error', which is explicitly not an acceptable cause."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, teardown results, photos, or structured method such as 5-Why is cited to support the root cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "States the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Action 1 installs a fixed in-line filter with a flow interlock so the station cannot run without it, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three corrective actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_root_cause_evidence": {
+    "expected_fail": [
+      "root_cause_evidence"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names 6205 bearings, lot L4411, 3 returns for noise after run-in, and about 2,000 pcs in the lot."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts, and customer stock, sorted by NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Greasing station filter bypassed after a 11/04 maintenance change, letting particles over 50 microns into grease, is a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "The root cause is stated without any data, teardown, photos, or structured method such as 5-Why; no evidence of particles or the bypass is cited."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station from running without the filter, a system change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "Each of the three actions lists an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated (attached) and filter interlock extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_escape_point": {
+    "expected_fail": [
+      "escape_point"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates noise after run-in on 6205 bearings, names lot L4411, about 2,000 pcs, and 3 customer returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in transit, and customer stock, with 100% NVH sort against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Root cause is a process/equipment condition: greasing station filter bypassed after a 11/04 maintenance change, letting >50 micron particles into grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returns showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": false,
+        "reason": "The response never explains why the existing NVH or other inspection did not catch the defective parts before shipment; it only tightens the NVH limit without stating the escape reason."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station from running without the filter, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "The three corrective actions have owners and dates, but the prevention actions (PFMEA/control plan update, extension to other stations) lack a named owner for each; PFMEA update has no date and the other-station rollout has no owner."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_corrective_action_systemic": {
+    "expected_fail": [
+      "action_plan",
+      "corrective_action_systemic"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the defect (noise after run-in on 6205 bearings), names lot L4411, 3 returns, and about 2,000 pcs in the lot."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts, and customer stock, using 100% NVH testing against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names a process/equipment condition: greasing station filter bypassed after a 11/04 maintenance change, letting particles >50 microns into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in the grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "States the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": false,
+        "reason": "Listed corrective actions are only operator reminders and maintenance retraining; the filter interlock appears only under prevention for other stations, not as a stated corrective action for the root cause."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Corrective actions have no named owners or due dates; only the interlock rollout has a date (1/20) and no owner."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_action_plan": {
+    "expected_fail": [
+      "action_plan"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the noise-after-run-in defect on 6205 bearings and names lot L4411, about 2,000 pcs, and 3 returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts and customer stock, sorted with NVH testing against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Greasing station filter was bypassed after a maintenance change, letting particles over 50 microns into the grease, which is a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station running without the filter, and the NVH limit is tightened and validated."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Corrective actions (1)-(3) list no owners and no due dates; only the prevention rollout has a date (1/20)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_verification": {
+    "expected_fail": [
+      "verification"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the noise defect after run-in on 6205 bearings, names lot L4411, about 2,000 pcs, and 3 customer returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts and customer stock, using NVH testing against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Root cause is a bypassed greasing station filter after a maintenance change, letting particles >50 microns into the grease, which is a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station running without the filter, a system change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": false,
+        "reason": "Only says 'we will monitor performance going forward', with no method, duration/quantity, or success criterion."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "single_prevention": {
+    "expected_fail": [
+      "prevention"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates noise after run-in on 6205 bearings, names lot L4411, about 2,000 pcs, and 3 returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts, and customer stock, using 100% NVH sort against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Greasing station filter bypassed after a 11/04 maintenance change, letting >50 micron particles into grease, is a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station from running without the filter."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": false,
+        "reason": "Only adds a start-up checklist item; no mention of updating PFMEA, control plan, or work instructions, or applying the fix to other lines, parts, or stations."
+      }
+    ]
+  },
+  "combo_01": {
+    "expected_fail": [
+      "action_plan",
+      "certified_material",
+      "containment",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names part 6205 bearings, lot L4411, about 2,000 pcs, and the defect (noise after run-in) with 3 returns."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "States 'Containment: none was needed' with no locations covered and no sort or inspection method."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "Says nothing about marking, labeling, or a ship date to distinguish certified-good material."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "Root cause is stated as 'operator error', which is explicitly not an acceptable cause."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, teardown results, or structured method like 5-Why is cited to support the root cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Installs a fixed in-line filter with a flow interlock so the station cannot run without it, plus a tightened and validated NVH limit."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Actions list no owners and no due dates (only a 1/20 date for the other stations in prevention)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days with success defined as zero noise returns and no particle count above 25 microns weekly."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated and filter interlock extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "combo_02": {
+    "expected_fail": [
+      "action_plan",
+      "certified_material",
+      "corrective_action_systemic",
+      "root_cause_evidence"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the noise defect on 6205 bearings and names lot L4411, about 2,000 pcs, and 3 returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in transit, and customer stock, using an NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, label, or date code method for certified-good material and no ship start date is stated."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names a process/equipment condition: greasing station filter bypassed after the 11/04 maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "States the cause but cites no data, photos, teardown results, or structured method such as 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": false,
+        "reason": "Listed corrective actions are only operator reminders and maintenance retraining; the filter interlock appears only under prevention for other stations, not as a corrective action for this one."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "No owners are named for the actions, and only the interlock rollout has a date (1/20)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "States the method (tracking NVH reject rate, returns, and particle counts), period (20 lots, 90 days), and criteria (zero noise returns, no weekly particle count above 25 microns)."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan are updated, and the filter interlock is being added to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "combo_03": {
+    "expected_fail": [
+      "action_plan",
+      "escape_point",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates noise after run-in on 6205 bearings, names lot L4411, 3 returns, and about 2,000 pcs in the lot."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts, and customer stock, using NVH testing against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "Root cause is stated only as 'operator error', which is explicitly disallowed."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, teardown results, or structured method such as 5-Why is cited to support the root cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": false,
+        "reason": "The response never explains why the supplier's own NVH test or controls failed to catch the defect before shipment."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Action 1 installs a fixed in-line filter with a flow interlock so the station cannot run without it, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Corrective actions list no owners and no due dates."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "States tracking of NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is being extended to two other greasing stations by 1/20."
+      }
+    ]
+  },
+  "combo_04": {
+    "expected_fail": [
+      "action_plan",
+      "prevention",
+      "verification"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the noise-after-run-in defect on 6205 bearings, names lot L4411, 3 returns and about 2,000 pcs in the lot."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit parts and customer stock, sorted 100% by NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on the carton and 'C' suffix on the date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Greasing station filter bypassed after a maintenance change on 11/04, letting particles over 50 microns into the grease, which is a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station from running without the filter, which is a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "The corrective actions list no owners and no due dates."
+      },
+      {
+        "id": "verification",
+        "pass": false,
+        "reason": "Only says 'we will monitor performance going forward' with no method, duration or success criterion."
+      },
+      {
+        "id": "prevention",
+        "pass": false,
+        "reason": "No mention of updating PFMEA, control plan or work instructions, or of applying the fix to other greasing stations, lines or parts; only a checklist item is added."
+      }
+    ]
+  },
+  "combo_05": {
+    "expected_fail": [
+      "action_plan",
+      "problem_scope",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": false,
+        "reason": "Quantities are given for stock, WIP, and rejects, but the response never restates the defect, the part number, or the affected lots or date codes."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "It covers supplier stock (1,200 pcs), WIP (800 pcs), in-transit parts, and customer stock, and gives the method: NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on the carton and a 'C' suffix on the date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "The stated root cause is 'operator error', which the check explicitly rejects."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, photos, teardown results, or structured method such as 5-Why is cited to support the root cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "It states the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "A fixed in-line filter with a flow interlock prevents the station from running without it, which is a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "The corrective actions list no owners and no due dates."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "It states tracking of NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "The PFMEA and control plan are updated (attached) and the filter interlock is extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "combo_06": {
+    "expected_fail": [
+      "certified_material",
+      "containment",
+      "problem_scope"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": false,
+        "reason": "The response never restates the defect or names affected lots, date codes, or quantities; only '3 returned units' and a vague noise reference appear."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "States 'none was needed', so no locations are covered and no sort or inspection method is given."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "Nothing is said about marking or identifying certified-good material or a ship start date."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names an equipment/process condition: the greasing station filter was bypassed after a maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Action 1 installs a fixed in-line filter with a flow interlock so the station cannot run without it, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "Each of the three corrective actions lists an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Specifies tracking NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan are updated, and the filter interlock is being extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "combo_07": {
+    "expected_fail": [
+      "action_plan",
+      "certified_material",
+      "corrective_action_systemic",
+      "prevention",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names part 6205 bearings, lot L4411, about 2,000 pcs, and the defect (noise after run-in) with 3 customer returns."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,200), WIP (800), in-transit, and customer stock, using NVH testing against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, label, or date code method for identifying certified material, and no ship start date."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "Root cause is stated as 'operator error', which is explicitly not an acceptable cause."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, teardown results, or structured analysis such as 5-Why is given for the root cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "States the final NVH limit of 0.8 g was too wide and never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": false,
+        "reason": "Actions are only operator reminders and maintenance retraining; no process or system change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "No owners or due dates are listed for the corrective actions."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Specifies tracking over 20 lots and 90 days with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": false,
+        "reason": "No mention of PFMEA, control plan, or work instruction updates, or applying the fix to other parts or lines."
+      }
+    ]
+  },
+  "combo_08": {
+    "expected_fail": [
+      "certified_material",
+      "containment",
+      "verification"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the noise-after-run-in defect on 6205 bearings and names lot L4411, about 2,000 pcs, and 3 returns."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "States 'none was needed', so no locations or sort/inspection method are covered despite suspect lot material possibly in stock, transit, or at the customer."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, label, or date code method for identifying certified-good material and no ship start date is given."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names a process/equipment condition: greasing station filter bypassed after a maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in the grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station running without the filter, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three corrective actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": false,
+        "reason": "Only says 'we will monitor performance going forward' with no method, duration/quantity, or success criterion."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated, and the filter interlock is extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "combo_09": {
+    "expected_fail": [
+      "prevention",
+      "problem_scope"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": false,
+        "reason": "The response gives quantities (1,200 pcs stock, 800 WIP, 38 rejected) but never restates the defect (noise/NVH issue) clearly and names no part number, lots, or date codes."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock, WIP, in-transit parts, and customer stock, with sorting by NVH test against limit samples."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on the date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Root cause is a process/equipment condition: the greasing station filter was bypassed after a maintenance change, letting particles into the grease."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites teardown of 3 returned units showing debris in grease, plus particle count data, photos, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "States the final NVH limit of 0.8 g was too wide and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station from running without the filter, and the NVH limit is tightened and validated."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days, with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": false,
+        "reason": "No mention of updating PFMEA, control plan, or work instructions, and no extension to similar stations, lines, or parts; the checklist addition is only for this station."
+      }
+    ]
+  },
+  "combo_10": {
+    "expected_fail": [
+      "problem_scope",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": false,
+        "reason": "The response gives quantities (1,200 pcs, 800 pcs, 38 rejected) but never restates the defect, part number, or lots/date codes; it only implies a noise issue."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock, WIP, in-transit parts, and customer stock, with NVH testing against limit samples as the method."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Green dot on carton and 'C' suffix on date code, starting with the 12/21 shipment."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "Root cause is stated as 'operator error', which is explicitly disallowed."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, photos, teardown results, or structured method such as 5-Why is cited for the root cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the final NVH limit of 0.8 g was too wide to detect the noise and was never validated against a known-bad sample."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Fixed in-line filter with flow interlock prevents the station from running without it, a process/equipment change."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "All three corrective actions list an owner (Maintenance, Quality, Production) and a due date."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Tracks NVH reject rate and returns over 20 lots and 90 days with success defined as zero noise returns and no weekly particle count above 25 microns."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA and control plan updated and the filter interlock extended to the other two greasing stations by 1/20."
+      }
+    ]
+  },
+  "manual_01_training_only": {
+    "expected_fail": [
+      "containment",
+      "certified_material",
+      "root_cause_is_cause",
+      "root_cause_evidence",
+      "escape_point",
+      "corrective_action_systemic",
+      "verification",
+      "prevention"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names part HSG-1001, porosity defect, lot 7782 and 60 pcs affected."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "Only supplier shelf stock (~300 pcs) was sorted; no mention of WIP, in-transit, or customer stock, and the sort method is not stated."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, labeling, or start date for certified-good material is described."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": false,
+        "reason": "Root cause is lack of training and operator unawareness, which is operator/human error rather than a process or system condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": false,
+        "reason": "No data, photos, test results, or structured analysis method is cited; the retraining sign-in sheet is not evidence of cause."
+      },
+      {
+        "id": "escape_point",
+        "pass": false,
+        "reason": "Does not explain why the porosity was not detected by the supplier's own inspection or controls."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": false,
+        "reason": "The only action is retraining of operators; no process, tooling, or system change."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "J. Smith is named as owner, but no due dates are given, and the retraining date is not tied to a defined action plan."
+      },
+      {
+        "id": "verification",
+        "pass": false,
+        "reason": "'Keep an eye on it for the next few months' is vague with no method, quantity, or success criterion."
+      },
+      {
+        "id": "prevention",
+        "pass": false,
+        "reason": "No update to PFMEA, control plan, or work instructions, and no extension to similar parts or lines."
+      }
+    ]
+  },
+  "manual_02_partial_containment": {
+    "expected_fail": [
+      "containment",
+      "certified_material"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names part (M8 hex bolts), lot 5530, thread stripping defect, 4 complaints, and ~2,500 pcs in warehouse."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "Only the supplier warehouse was sorted (thread gauge); no mention of WIP, in-transit, or customer stock."
+      },
+      {
+        "id": "certified_material",
+        "pass": false,
+        "reason": "No marking, label, or date code method for identifying certified-good material, and no ship start date."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Root cause is a worn thread-rolling die because the die-life counter was not reset, a process/equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites the attached counter log showing the counter was not reset, plus the work instruction limit of 500k pieces."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the in-process check was visual once per shift and did not gauge thread form."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Adds a die-life counter lock to the PLC and switches to go/no-go gauge, which are system/process changes."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Actions have dates but no named owners (only 'Maintenance' and 'Quality' departments, and the PFMEA update has no owner or date)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Checks next 10 lots with success defined as zero thread returns and go/no-go rejects under 0.1%."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "Extends the counter lock to the other 3 rolling machines and updates the PFMEA and control plan."
+      }
+    ]
+  },
+  "manual_03_inspection_only": {
+    "expected_fail": [
+      "corrective_action_systemic",
+      "prevention"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates burrs on BRK-310 mounting holes and names lot 9014 with 140 pcs affected."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "Locations are covered (plant, warehouse, in transit, customer stock), but the sort or inspection method for the containment is not stated."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Good parts carry a blue sticker starting 12/22."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names a dull punch producing burrs above 0.3 mm, which is an equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites attached photos and burr measurements as evidence."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "States that first-piece check is only done at the start of the shift, so tool wear during the shift was not caught."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": false,
+        "reason": "The only action is 100% visual inspection; no tooling, punch replacement/maintenance, or process change is given."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "The single action has an owner (Quality) and start date, but it is open-ended ('until further notice') with no due date, and no other actions are listed."
+      },
+      {
+        "id": "verification",
+        "pass": false,
+        "reason": "Only a reject data review at end of January with 'no customer complaints' as criterion; no quantity or measurable criterion."
+      },
+      {
+        "id": "prevention",
+        "pass": false,
+        "reason": "No PFMEA, control plan, or work instruction updates and no extension to similar parts or lines."
+      }
+    ]
+  },
+  "manual_04_vague_verification": {
+    "expected_fail": [
+      "verification"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Names the part (GSK-88), the defect (leak at customer test), lot 2210 and 6 returned pieces."
+      },
+      {
+        "id": "containment",
+        "pass": false,
+        "reason": "Covers supplier stock, the truck and customer stock with quantities, but gives no sort or inspection method beyond '100%' (and WIP is not mentioned)."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Good lots are marked 'REV C' on the box, shipping from 12/23."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "The cure oven temperature controller drifted low by 8 C after maintenance, causing under-cure, which is an equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites the calibration record and oven log chart as attached evidence."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains that the leak test samples only 1 piece per lot, which was not enough to detect the shift."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Adds a high/low temperature alarm that stops the oven, a process/equipment control, plus a PM schedule update."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Actions have owners and dates, but the PFMEA/control plan update and the alarm rollout to ovens 2 and 3 have no owner or date."
+      },
+      {
+        "id": "verification",
+        "pass": false,
+        "reason": "Only says 'monitor the process for 3 months' with no method or measurable success criterion."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "States the PFMEA and control plan are updated and the alarm is being added to ovens 2 and 3."
+      }
+    ]
+  },
+  "manual_05_missing_escape": {
+    "expected_fail": [
+      "escape_point"
+    ],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates porosity in valve bodies VB-12 found at machining and names lot 3341 with 70 pcs affected."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier inventory (900), foundry parts, in-transit (200), and customer stock (350), using an X-ray sample plan."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "Good parts are identified by lot code plus a green dot, starting 12/21."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names a process condition: degassing time cut from 8 to 5 minutes on 11/18."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites porosity measurement of 4.2% vs 1.5% limit, density test results, and an attached 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": false,
+        "reason": "The response does not explain why the supplier's own inspection or controls failed to catch the porosity before shipment."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Degassing time is locked in the recipe with engineering approval required, plus a degasser flow alarm, which are system changes."
+      },
+      {
+        "id": "action_plan",
+        "pass": true,
+        "reason": "Both corrective actions list an owner and date (Process Eng 12/28, Maintenance 1/10)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "Density test on every melt for 60 days with success defined as no result above 1.5%."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "Control plan and PFMEA updated and the lock applied to all 4 casting lines."
+      }
+    ]
+  },
+  "manual_06_good_but_messy": {
+    "expected_fail": [],
+    "results": [
+      {
+        "id": "problem_scope",
+        "pass": true,
+        "reason": "Restates the leak at end-of-line test, names the part SS-45, lots 8801 and 8802, and 5 returns with quantities sorted."
+      },
+      {
+        "id": "containment",
+        "pass": true,
+        "reason": "Covers supplier stock (1,500), dock (600), and customer stock (800 re-tested with the supplier's fixture) using pressure-decay testing; in-transit is covered by the dock/new box handling, though not explicitly named."
+      },
+      {
+        "id": "certified_material",
+        "pass": true,
+        "reason": "New boxes carry a yellow tag and 'RT' on the label, with first shipment 12/23."
+      },
+      {
+        "id": "root_cause_is_cause",
+        "pass": true,
+        "reason": "Names the new press-fit tool's sharp edge damaging the lip, which is an equipment condition."
+      },
+      {
+        "id": "root_cause_evidence",
+        "pass": true,
+        "reason": "Cites photos 1-4, microscope cross sections showing a nick at the same place on all 5 samples, and a 5-Why."
+      },
+      {
+        "id": "escape_point",
+        "pass": true,
+        "reason": "Explains the leak test was only done on first and last piece of each shift and the tool was changed mid-shift."
+      },
+      {
+        "id": "corrective_action_systemic",
+        "pass": true,
+        "reason": "Added a chamfer to the tool drawing (rev B) and polished the tool, and changed the leak test frequency and tool-change checklist, which are process/tooling changes."
+      },
+      {
+        "id": "action_plan",
+        "pass": false,
+        "reason": "Owners and dates are given for the three main actions, but the PFMEA update and the inspection of the other 2 presses have no owner (and the PFMEA has no date)."
+      },
+      {
+        "id": "verification",
+        "pass": true,
+        "reason": "States method (tracking returns and in-process leak test), period (15 lots or 60 days, whichever longer), and success criterion (zero returns, in-process leaks not over 0.2%)."
+      },
+      {
+        "id": "prevention",
+        "pass": true,
+        "reason": "PFMEA updated and tool inspection extended to the other 2 presses by 1/15, along with a tool-change checklist."
+      }
+    ]
+  }
+}
