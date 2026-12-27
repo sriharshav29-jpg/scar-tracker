@@ -1,0 +1,177 @@
+[
+  {
+    "name": "all_good",
+    "expected_fail": [],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_problem_scope",
+    "expected_fail": [
+      "problem_scope"
+    ],
+    "text": "Thank you for your SCAR. We have reviewed it.\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_containment",
+    "expected_fail": [
+      "certified_material",
+      "containment"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment: none was needed.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_certified_material",
+    "expected_fail": [
+      "certified_material"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_root_cause_is_cause",
+    "expected_fail": [
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: operator error.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_root_cause_evidence",
+    "expected_fail": [
+      "root_cause_evidence"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_escape_point",
+    "expected_fail": [
+      "escape_point"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_corrective_action_systemic",
+    "expected_fail": [
+      "action_plan",
+      "corrective_action_systemic"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: all operators have been reminded to follow the procedure, and the maintenance team will be retrained.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_action_plan",
+    "expected_fail": [
+      "action_plan"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. (3) Add the filter check to the daily start-up checklist.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_verification",
+    "expected_fail": [
+      "verification"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will monitor performance going forward.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "single_prevention",
+    "expected_fail": [
+      "prevention"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns."
+  },
+  {
+    "name": "combo_01",
+    "expected_fail": [
+      "action_plan",
+      "certified_material",
+      "containment",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment: none was needed.\n\nRoot cause: operator error.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. (3) Add the filter check to the daily start-up checklist.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "combo_02",
+    "expected_fail": [
+      "action_plan",
+      "certified_material",
+      "corrective_action_systemic",
+      "root_cause_evidence"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: all operators have been reminded to follow the procedure, and the maintenance team will be retrained.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "combo_03",
+    "expected_fail": [
+      "action_plan",
+      "escape_point",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: operator error.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. (3) Add the filter check to the daily start-up checklist.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "combo_04",
+    "expected_fail": [
+      "action_plan",
+      "prevention",
+      "verification"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. (3) Add the filter check to the daily start-up checklist.\n\nVerification: we will monitor performance going forward."
+  },
+  {
+    "name": "combo_05",
+    "expected_fail": [
+      "action_plan",
+      "problem_scope",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "text": "Thank you for your SCAR. We have reviewed it.\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: operator error.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. (3) Add the filter check to the daily start-up checklist.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "combo_06",
+    "expected_fail": [
+      "certified_material",
+      "containment",
+      "problem_scope"
+    ],
+    "text": "Thank you for your SCAR. We have reviewed it.\n\nContainment: none was needed.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "combo_07",
+    "expected_fail": [
+      "action_plan",
+      "certified_material",
+      "corrective_action_systemic",
+      "prevention",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nRoot cause: operator error.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: all operators have been reminded to follow the procedure, and the maintenance team will be retrained.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns."
+  },
+  {
+    "name": "combo_08",
+    "expected_fail": [
+      "certified_material",
+      "containment",
+      "verification"
+    ],
+    "text": "Response to SCAR-2026-001: 6205 bearings, lot L4411, 3 customer returns for noise after run-in (about 2,000 pcs in the lot).\n\nContainment: none was needed.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will monitor performance going forward.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  },
+  {
+    "name": "combo_09",
+    "expected_fail": [
+      "prevention",
+      "problem_scope"
+    ],
+    "text": "Thank you for your SCAR. We have reviewed it.\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: the greasing station filter was bypassed after a maintenance change on 11/04, so particles above 50 microns entered the grease.\n\nEvidence: teardown of the 3 returned units showed debris in the grease. Particle count data, photos, and a 5-Why are attached.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns."
+  },
+  {
+    "name": "combo_10",
+    "expected_fail": [
+      "problem_scope",
+      "root_cause_evidence",
+      "root_cause_is_cause"
+    ],
+    "text": "Thank you for your SCAR. We have reviewed it.\n\nContainment (completed 12/20): we sorted 100% of our stock (1,200 pcs), our WIP (800 pcs), and parts in transit using an NVH test against limit samples. 38 pcs were rejected. The customer is sorting their stock with the same limit samples.\n\nCertified parts carry a green dot on the carton and a 'C' suffix on the date code, starting with the shipment of 12/21.\n\nRoot cause: operator error.\n\nEscape: the final NVH limit was set at 0.8 g, too wide to detect this noise, and it was never validated against a known-bad sample.\n\nCorrective actions: (1) Install a fixed in-line filter with a flow interlock so the station cannot run without it. Owner: Maintenance, due 1/10. (2) Tighten the NVH limit to 0.5 g and validate it with limit samples. Owner: Quality, due 1/05. (3) Add the filter check to the daily start-up checklist. Owner: Production, due 12/28.\n\nVerification: we will track the NVH reject rate and customer returns over the next 20 lots and 90 days. Success means zero noise returns and no weekly particle count above 25 microns.\n\nPrevention: the PFMEA and control plan are updated (attached), and the same filter interlock is being added to the other two greasing stations by 1/20."
+  }
+]
